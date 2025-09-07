@@ -13,4 +13,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## mkdir
 	Creates a new directory (folder). Example 'mkdir projects'
 
+## rm
+	Removes files or directories. Example: 'rm file.txt'
+
 
