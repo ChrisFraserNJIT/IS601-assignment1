@@ -10,4 +10,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## pwd
 	Displays the full path of the current directory. Example 'pwd'
 
+## mkdir
+	Creates a new directory (folder). Example 'mkdir projects'
+
 
