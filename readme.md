@@ -4,3 +4,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## ls
 	Lists files and directories in the current folder. Example: 'ls  -l"
 
+## cd
+	Changes the current directory. Example: 'cd Documents   cd ..'
+
+
