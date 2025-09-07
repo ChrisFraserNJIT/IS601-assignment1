@@ -22,4 +22,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## cat
 	Displays the contents of a file. Example: 'cat readme.md'
 
+## echo
+	Prints text to the terminal or writes it into a file. Example: 'echo "Hello World" **or** echo "Line" >> file.txt
+
 
