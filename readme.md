@@ -43,4 +43,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## git log
 	Shows a history of commits in the repository. Example: 'git log --oneline '
 
+## git push
+	Uploads local commits to GitHub. Example: 'git push origin main'
+
 
