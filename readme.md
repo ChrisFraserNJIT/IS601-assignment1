@@ -7,4 +7,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## cd
 	Changes the current directory. Example: 'cd Documents   cd ..'
 
+## pwd
+	Displays the full path of the current directory. Example 'pwd'
+
 
