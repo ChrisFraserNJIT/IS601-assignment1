@@ -31,4 +31,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## mv
 	Moves or renames files and directories.
 
+## git status
+	Shows the current state of your Git repository. Example: 'git status'
+
 
