@@ -34,4 +34,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## git status
 	Shows the current state of your Git repository. Example: 'git status'
 
+## git add
+	Stages changes (files) to be committed. Example: 'git add readme.md'
+
 
