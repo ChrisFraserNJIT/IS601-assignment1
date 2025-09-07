@@ -16,4 +16,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## rm
 	Removes files or directories. Example: 'rm file.txt'
 
+## touch
+	Creates an empty file or uptes the timestamp of an existing file. Example: 'touch notes.txt'
+
 
