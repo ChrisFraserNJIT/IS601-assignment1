@@ -40,4 +40,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## git commit
 	Saves staged changes in the respoitory with a message. Example: 'git commit -m "added explanation" '
 
+## git log
+	Shows a history of commits in the repository. Example: 'git log --oneline '
+
 
