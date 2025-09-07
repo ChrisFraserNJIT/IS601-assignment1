@@ -37,4 +37,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## git add
 	Stages changes (files) to be committed. Example: 'git add readme.md'
 
+## git commit
+	Saves staged changes in the respoitory with a message. Example: 'git commit -m "added explanation" '
+
 
