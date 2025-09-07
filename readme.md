@@ -28,4 +28,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## cp
 	Copies files or directories. Example: 'cp file.txt backup.txt'
 
+## mv
+	Moves or renames files and directories.
+
 
