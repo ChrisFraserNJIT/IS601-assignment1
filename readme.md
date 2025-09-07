@@ -1,2 +1,6 @@
 # Linux & Git Command Cheat Sheet
 These are useful commands for efficieny while using Linux & Git.
+
+## ls
+	Lists files and directories in the current folder. Example: 'ls  -l"
+
