@@ -19,4 +19,7 @@ These are useful commands for efficieny while using Linux & Git.
 ## touch
 	Creates an empty file or uptes the timestamp of an existing file. Example: 'touch notes.txt'
 
+## cat
+	Displays the contents of a file. Example: 'cat readme.md'
+
 
